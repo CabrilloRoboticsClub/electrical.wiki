@@ -3,3 +3,7 @@ This holds all the documentation for our electronics from MATE ROV 2024 World Ch
 
 ![Electrical Stack mounted on ROV with electrical box top off](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Photos/ElectricalStackBoxTopOff.jpg)
 
+![Electrical team happy because no smoke at first full power up of electrical stack](https://github.com/CabrilloRoboticsClub/electrical/raw/main/Photos/Electrical_Team_Cellbrating_First_Full_Power_UpWithNoSmoke.jpg)
+
+**Electrical team happy because no smoke at first full power up of electrical stack**
+
