@@ -30,3 +30,8 @@ The Pi Hat, a custom-designed PCB, interfaces with the Raspberry Pi 4 and acts a
 [V1.0 Schematic (PDF)](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Pi%20PCB%20Hat/pi_hat_pinout.pdf)
 ![Pi_Hat_Schematic](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Pi%20PCB%20Hat/Pi_Hat_Schematic.jpg)
 
+**To Do**
+
+V2: In design phase
+
+- will carrier an CM4 instead to of using a RPi4 to increase space efficiency and eliminate bloat that is not needed
