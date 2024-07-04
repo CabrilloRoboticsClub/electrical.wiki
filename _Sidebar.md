@@ -6,7 +6,7 @@
 
 **Boards**
 
-*[Pi Hat PCB](https://github.com/CabrilloRoboticsClub/electrical/wiki/Pi-Hat-PCB)
+* [Pi Hat PCB](https://github.com/CabrilloRoboticsClub/electrical/wiki/Pi-Hat-PCB)
 
 **Teather**
 
