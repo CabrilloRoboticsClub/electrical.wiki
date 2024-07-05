@@ -13,7 +13,8 @@ The Pi Hat, a custom-designed PCB, interfaces with the Raspberry Pi 4 and acts a
 
 * `V1.0` tested and functional. Some bugs with the PCA servo driver, but this is only in use for the status LED, as we are using the Pico for all PWM
 Notes from V1.0 design processes:
-Serves as general purpose information, as well as a checklist. Therefore every major connection/interaction must be listed here. by Isaac Eda
+
+**Serves as general purpose information, as well as a checklist. Therefore every major connection/interaction must be listed here. by Isaac Eda**
 
 RPI Headers
 - This is the interface for the Raspberry Pi 4(RPi 4)
