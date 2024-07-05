@@ -2,6 +2,13 @@
 
 ## Outline
 
+![Power board Top](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Photos/Power%20Board%20Top.png)
+
+![Power board bottom](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Photos/Power%20Board%20Bottom.png)
+
+![Power Board Side](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Photos/ESC%20Carrier%20Board%20Side.png)
+
+The power distribution board converts the 48V from the surface to 12V and 5V to power all ROV systems 
 
 # Detailed Description
 
