@@ -66,7 +66,7 @@ PICO W Headers
 
 (TODO: need to add links and descriptions) 
 
-[V1.0 Schematic (PDF)](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Pi%20PCB%20Hat/pi_hat_pinout.pdf)
+**[V1.0 Schematic (PDF)](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Pi%20PCB%20Hat/pi_hat_pinout.pdf)**
 ![Pi_Hat_Schematic](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Pi%20PCB%20Hat/Pi_Hat_Schematic.jpg)
 
 **To Do**
