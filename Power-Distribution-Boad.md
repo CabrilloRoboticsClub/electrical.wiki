@@ -42,8 +42,8 @@ The 12V board supplies power to the ESC carrier boards and the Pi Hat. A [5V 1/1
 - The only problem is the MR-30 connectors have the wrong polarity, but the ESC carrier boards do too. If I was to do a 'V1.1', I would fix this, but this does not effect functionality in anyway. Just noting this if anyone ever does bench testing on this line of boards, make sure that your polarity is correct
 
 
-[V1.0 Schematic (PDF) Need to clean up and add TODO](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Pi%20PCB%20Hat/pi_hat_pinout.pdf)
-![Pi_Hat_Schematic](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Pi%20PCB%20Hat/Pi_Hat_Schematic.jpg)
+[V1.0 Schematic (PDF)](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Power_Distribution_Board/Power%20Distribution%20Board%20Schmatetic.pdf)
+![Power distribution board image](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Photos/Power%20Distrubtion%20Board%20Schmatetic.jpg)
 
 **To Do**
 
