@@ -24,15 +24,17 @@ The 12V board supplies power to the ESC carrier boards and the Pi Hat. A [5V 1/1
 **Testing**
 - used a ~10:1 VD to test the top side supply, need to do this so you do not blow up the scope
 
-[VD](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Photos/IMG_3197.jpg)
+![VD](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Photos/IMG_3197.jpg)
 
 - With out filtering, this would occur about 1 in 100 power cycles resulting in power modules being killed: [see scope recording video](https://www.youtube.com/watch?v=AjKIGkmJ5-M)
+
 - With filtering we were able to dampen this spike
 
-[with filtering](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Photos/IMG_3235.jpg)
+![with filtering](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Photos/IMG_3235.jpg)
 
 - This is the IC on the power module that failed
-[exploded IC](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Photos/IMG_3206.jpg)
+
+![exploded IC](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Photos/IMG_3206.jpg)
 
 **Current Status**
 
