@@ -21,6 +21,18 @@ The 48V Mean Well power supply on the surface produced random high voltage trans
 
 The 12V board supplies power to the ESC carrier boards and the Pi Hat. A [5V 1/16 brick](https://flexpowermodules.com/resources/fpm-techspec-pku3500s) converts the 12V to 5V to supply power to the Pi Hat. The board delivers a peak power of 900W to the ESC carrier boards. Both of these power modules have built-in over-temperature protection and short circuit protection (on the output side). The Pi Hat is able to read the temperature and power draw of the BMR4800102/002 using the PMBus. The heat from the system is dissipated into the water via conduction. This board is made from 2oz copper to reduce internal resistance.
 
+**Testing**
+- used a ~10:1 VD to test the top side supply, need to do this so you do not blow up the scope
+
+[VD](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Photos/IMG_3197.jpg)
+
+- With out filtering, this would occur about 1 in 100 power cycles resulting in power modules being killed: [see scope recording video](https://www.youtube.com/watch?v=AjKIGkmJ5-M)
+- With filtering we were able to dampen this spike
+
+[with filtering](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Photos/IMG_3235.jpg)
+
+- This is the IC on the power module that failed
+[exploded IC](https://github.com/CabrilloRoboticsClub/electrical/blob/main/Photos/IMG_3206.jpg)
 
 **Current Status**
 
