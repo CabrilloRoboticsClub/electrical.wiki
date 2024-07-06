@@ -7,6 +7,7 @@
 **Boards**
 
 * [Pi Hat PCB](https://github.com/CabrilloRoboticsClub/electrical/wiki/Pi-Hat-PCB)
+* [Power Distribution Boad](https://github.com/CabrilloRoboticsClub/electrical/wiki/Power-Distribution-Boad)
 
 **Teather**
 
