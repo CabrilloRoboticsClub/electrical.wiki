@@ -19,7 +19,7 @@ The ESC Carrier Board, a custom-designed PCB, interfaces with the power board as
 
 **To Do**
 
-V2: In design phase (We will be using these same ESCs from RoboSub so a new carrier board will be on its way
+V2: In design phase (We will be using these same ESCs from RoboSub so a new carrier board will be on its way)
 
 - Reconfigure so it plugs into bottom of a backplane instead of side of backplane
 - Add an RP2040 directly on the carrier board
